@@ -7,6 +7,12 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Fixed
+
+- **La guía dice qué borrar de la plantilla.** Con «Use this template», el perfil
+  heredaba `.github/FUNDING.yml` y mostraba un botón «Sponsor» hacia el autor de la
+  plantilla, además de su CHANGELOG, licencia y archivos de comunidad.
+
 ## [1.1.0] - 2026-06-30
 
 ### Changed
