@@ -37,6 +37,11 @@ git init
 5. En **Contacto**, deja solo los badges de las redes que uses (incluido el de email) y apunta los enlaces a tus perfiles.
    Los badges usan `style=flat`; puedes cambiar `logo` y colores en [shields.io](https://shields.io).
 6. Borra el **comentario de instrucciones** del inicio del README y este archivo.
+7. **Borra los archivos de la plantilla** si la creaste con «Use this template»:
+   `.github/` (entero), `CHANGELOG.md` y `LICENSE`. Sobre todo
+   `.github/FUNDING.yml`: apunta a la cuenta del autor de la plantilla, y si lo dejas,
+   tu repositorio muestra un botón «Sponsor» que no es tuyo. En tu perfil solo hace
+   falta el `README.md`.
 
 ## 4. Verifica antes de publicar
 

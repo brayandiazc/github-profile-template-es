@@ -4,6 +4,7 @@
   2. Copia este README.md a ese repositorio: se mostrará automáticamente en tu perfil.
   3. Reemplaza los textos entre [corchetes] y los marcados con ✏️ por tu información.
   4. Elimina las secciones que no uses y este comentario. Guía completa en TEMPLATE-USAGE.md.
+  5. Borra la carpeta .github/, CHANGELOG.md y LICENSE: son de la plantilla, no de tu perfil.
 -->
 
 # 👋 [Tu Nombre]
